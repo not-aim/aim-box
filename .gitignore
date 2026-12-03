@@ -17,3 +17,5 @@
 *.before-*
 *.previous
 *.bak
+/AGENT.md
+/AGENTS.md
